@@ -1,0 +1,488 @@
+[
+ {
+  "id": "abstract-01",
+  "genre": "abstract",
+  "file": "covers/abstract-01.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.8,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-02",
+  "genre": "abstract",
+  "file": "covers/abstract-02.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.2,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-03",
+  "genre": "abstract",
+  "file": "covers/abstract-03.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.9,
+  "contrastLight": 1.1
+ },
+ {
+  "id": "abstract-04",
+  "genre": "abstract",
+  "file": "covers/abstract-04.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 13.2,
+  "contrastLight": 1.1
+ },
+ {
+  "id": "abstract-05",
+  "genre": "abstract",
+  "file": "covers/abstract-05.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.9,
+  "contrastLight": 1.1
+ },
+ {
+  "id": "detective-01",
+  "genre": "detective",
+  "file": "covers/detective-01.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 8.7,
+  "contrastLight": 1.7
+ },
+ {
+  "id": "detective-02",
+  "genre": "detective",
+  "file": "covers/detective-02.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 8.9,
+  "contrastLight": 1.7
+ },
+ {
+  "id": "detective-03",
+  "genre": "detective",
+  "file": "covers/detective-03.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 5.9,
+  "contrastLight": 2.5
+ },
+ {
+  "id": "detective-04",
+  "genre": "detective",
+  "file": "covers/detective-04.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 5.4,
+  "contrastLight": 2.7
+ },
+ {
+  "id": "fantasy-01",
+  "genre": "fantasy",
+  "file": "covers/fantasy-01.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.3,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "fantasy-02",
+  "genre": "fantasy",
+  "file": "covers/fantasy-02.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.3,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "fantasy-03",
+  "genre": "fantasy",
+  "file": "covers/fantasy-03.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.6,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "fantasy-04",
+  "genre": "fantasy",
+  "file": "covers/fantasy-04.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 10.7,
+  "contrastLight": 1.4
+ },
+ {
+  "id": "fantasy-05",
+  "genre": "fantasy",
+  "file": "covers/fantasy-05.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 9.8,
+  "contrastLight": 1.5
+ },
+ {
+  "id": "nonfiction-01",
+  "genre": "nonfiction",
+  "file": "covers/nonfiction-01.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.6,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "nonfiction-02",
+  "genre": "nonfiction",
+  "file": "covers/nonfiction-02.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.8,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "nonfiction-03",
+  "genre": "nonfiction",
+  "file": "covers/nonfiction-03.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.0,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "nonfiction-04",
+  "genre": "nonfiction",
+  "file": "covers/nonfiction-04.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.0,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "poetry-01",
+  "genre": "poetry",
+  "file": "covers/poetry-01.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.4,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "poetry-02",
+  "genre": "poetry",
+  "file": "covers/poetry-02.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.0,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "poetry-03",
+  "genre": "poetry",
+  "file": "covers/poetry-03.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 9.9,
+  "contrastLight": 1.5
+ },
+ {
+  "id": "poetry-04",
+  "genre": "poetry",
+  "file": "covers/poetry-04.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.7,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "prose-01",
+  "genre": "prose",
+  "file": "covers/prose-01.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.1,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "prose-02",
+  "genre": "prose",
+  "file": "covers/prose-02.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.0,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "prose-03",
+  "genre": "prose",
+  "file": "covers/prose-03.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.3,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "prose-04",
+  "genre": "prose",
+  "file": "covers/prose-04.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 10.7,
+  "contrastLight": 1.4
+ },
+ {
+  "id": "prose-05",
+  "genre": "prose",
+  "file": "covers/prose-05.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 10.7,
+  "contrastLight": 1.4
+ },
+ {
+  "id": "romance-01",
+  "genre": "romance",
+  "file": "covers/romance-01.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 10.7,
+  "contrastLight": 1.4
+ },
+ {
+  "id": "romance-02",
+  "genre": "romance",
+  "file": "covers/romance-02.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 10.4,
+  "contrastLight": 1.4
+ },
+ {
+  "id": "romance-03",
+  "genre": "romance",
+  "file": "covers/romance-03.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.0,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "romance-04",
+  "genre": "romance",
+  "file": "covers/romance-04.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.2,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "romance-05",
+  "genre": "romance",
+  "file": "covers/romance-05.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.3,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "romance-06",
+  "genre": "romance",
+  "file": "covers/romance-06.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 10.7,
+  "contrastLight": 1.4
+ },
+ {
+  "id": "romance-07",
+  "genre": "romance",
+  "file": "covers/romance-07.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 10.9,
+  "contrastLight": 1.4
+ },
+ {
+  "id": "scifi-01",
+  "genre": "scifi",
+  "file": "covers/scifi-01.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.7,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "scifi-02",
+  "genre": "scifi",
+  "file": "covers/scifi-02.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 10.4,
+  "contrastLight": 1.4
+ },
+ {
+  "id": "scifi-03",
+  "genre": "scifi",
+  "file": "covers/scifi-03.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.3,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "scifi-04",
+  "genre": "scifi",
+  "file": "covers/scifi-04.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.5,
+  "contrastLight": 1.3
+ },
+ {
+  "id": "abstract-06",
+  "genre": "abstract",
+  "file": "covers/abstract-06.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.7,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-07",
+  "genre": "abstract",
+  "file": "covers/abstract-07.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.7,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-08",
+  "genre": "abstract",
+  "file": "covers/abstract-08.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.7,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-09",
+  "genre": "abstract",
+  "file": "covers/abstract-09.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.6,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-10",
+  "genre": "abstract",
+  "file": "covers/abstract-10.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.8,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-11",
+  "genre": "abstract",
+  "file": "covers/abstract-11.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.6,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-12",
+  "genre": "abstract",
+  "file": "covers/abstract-12.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 11.9,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-13",
+  "genre": "abstract",
+  "file": "covers/abstract-13.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.9,
+  "contrastLight": 1.1
+ },
+ {
+  "id": "abstract-14",
+  "genre": "abstract",
+  "file": "covers/abstract-14.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.9,
+  "contrastLight": 1.1
+ },
+ {
+  "id": "abstract-15",
+  "genre": "abstract",
+  "file": "covers/abstract-15.webp",
+  "textZone": "top",
+  "text": "dark",
+  "contrastDark": 12.6,
+  "contrastLight": 1.2
+ },
+ {
+  "id": "abstract-dark-01",
+  "genre": "abstract",
+  "file": "covers/abstract-dark-01.webp",
+  "textZone": "top",
+  "text": "light",
+  "contrastDark": 1.0,
+  "contrastLight": 14.5
+ },
+ {
+  "id": "abstract-dark-02",
+  "genre": "abstract",
+  "file": "covers/abstract-dark-02.webp",
+  "textZone": "top",
+  "text": "light",
+  "contrastDark": 1.0,
+  "contrastLight": 15.2
+ },
+ {
+  "id": "abstract-dark-03",
+  "genre": "abstract",
+  "file": "covers/abstract-dark-03.webp",
+  "textZone": "top",
+  "text": "light",
+  "contrastDark": 1.0,
+  "contrastLight": 14.3
+ },
+ {
+  "id": "abstract-dark-04",
+  "genre": "abstract",
+  "file": "covers/abstract-dark-04.webp",
+  "textZone": "top",
+  "text": "light",
+  "contrastDark": 1.0,
+  "contrastLight": 15.3
+ },
+ {
+  "id": "abstract-dark-05",
+  "genre": "abstract",
+  "file": "covers/abstract-dark-05.webp",
+  "textZone": "top",
+  "text": "light",
+  "contrastDark": 1.1,
+  "contrastLight": 13.5
+ },
+ {
+  "id": "abstract-dark-06",
+  "genre": "abstract",
+  "file": "covers/abstract-dark-06.webp",
+  "textZone": "top",
+  "text": "light",
+  "contrastDark": 1.0,
+  "contrastLight": 15.4
+ }
+]

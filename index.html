@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!--
+      Запросы — только к своему сайту и к источникам поиска книг (Google Books, Open Library и её
+      обложки на archive.org, Фантлаб, Wikidata). Ни аналитики, ни шрифтов с чужих сайтов.
+      Прокси картинок (задание 16, шаг 5) добавится сюда, когда будет его адрес.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://books.google.com https://covers.openlibrary.org https://*.archive.org https://archive.org https://fantlab.ru; font-src 'self'; connect-src 'self' https://buckram-proxy.jullone24-a25.workers.dev https://www.googleapis.com https://openlibrary.org https://covers.openlibrary.org https://archive.org https://*.archive.org https://api.fantlab.ru https://wsrv.nl https://query.wikidata.org; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>Buckram</title>
+    <meta name="description" content="Личная библиотека и дни чтения: статусы, календарь, статистика. Без аккаунтов, всё хранится у вас. Personal library and reading days." />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F0F10" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Buckram" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+    <style>html{background:#fff}body{margin:0}@media (prefers-color-scheme:dark){html{background:#0f0f10}}#boot{color:#5e5965;justify-content:center;align-items:center;font-family:Georgia,serif;display:flex;position:fixed;top:0;bottom:0;left:0;right:0}</style>
+    <script type="module" crossorigin src="./assets/index-DSb1xWzm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BV5C9aIT.css">
+  </head>
+  <body>
+    <div id="boot">Buckram</div>
+    <main id="app"></main>
+    <noscript>Buckram работает только с JavaScript. Buckram needs JavaScript.</noscript>
+  </body>
+</html>
